@@ -186,6 +186,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 
 > Integration with communication platforms for message management and channel operations. Enables AI models to interact with team communication tools.
 
+- <img src="https://www.cxrove.com/favicon.ico" height="14"/> [CXRove](https://github.com/amitcis-droid/cxrove-mcp)<sup><sup>⭐</sup></sup> - Official hosted Streamable HTTP MCP v2 server (`https://app.cxrove.com/api/mcp`) with OAuth 2.1 PKCE for 24/7 AI voice receptionists, phone number provisioning, knowledge bases, and call logs.
 - <img src="https://cdn.simpleicons.org/slack/E01E5A" height="14"/> [Slack](https://github.com/korotovsky/slack-mcp-server) - The most powerful MCP Slack Server with Stdio and SSE transports, Proxy support and no permission requirements on Slack Workspace.
 - <img src="https://www.line.me/favicon-32x32.png" height="14" /> [LINE Official Account](https://github.com/line/line-bot-mcp-server)<sup><sup>⭐</sup></sup> - Integrates the LINE Messaging API to connect an AI Agent to the LINE Official Account.
 - <img src="https://cdn.simpleicons.org/linear/5E6AD2" height="14"/> [Linear](https://github.com/jerhadf/linear-mcp-server) - Linear MCP Server. Provides integration with Linear's issue tracking system through MCP.
